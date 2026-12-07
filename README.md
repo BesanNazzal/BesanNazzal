@@ -6,6 +6,7 @@
   <a href="mailto:besannazzal2@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Amman,%20Jordan-1B2032?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
+➡️ My Work: [Orange-Coding-Academy](https://github.com/Orange-Coding-Academy) · [DOT-Jordan-BesanAyman](https://github.com/DOT-Jordan-BesanAyman)
 
 ---
 
@@ -37,7 +38,6 @@
 | [**POS System**](https://github.com/DOT-Jordan-BesanAyman/POS-BackEnd) | Point-of-sale system with a separate [frontend](https://github.com/DOT-Jordan-BesanAyman/POS-FrontEnd) and backend. | React · Node.js |
 | [**Computer Lab Reservation**](https://github.com/Orange-Coding-Academy/ComputerLab-ReservationSystem) | System for reserving computer lab sessions. | PHP · MySQL |
 
-➡️ More of my work: [Orange-Coding-Academy](https://github.com/Orange-Coding-Academy) · [DOT-Jordan-BesanAyman](https://github.com/DOT-Jordan-BesanAyman)
 
 ---
 
